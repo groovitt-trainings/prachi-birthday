@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f7">
+<title>For Prachi ♡</title>
+<style>
+:root{--pink:#f5a9bd;--rose:#d96f91;--ink:#594653;--cream:#fff9f4;--lav:#eee8fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+button,input{font:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#ffe0e9 0 8%,transparent 28%),radial-gradient(circle at 85% 75%,#e8ddff 0 8%,transparent 30%),linear-gradient(145deg,#fff8f3,#fff0f5)}
+.spark{position:absolute;font-size:24px;opacity:.7;animation:float 5s ease-in-out infinite}.s1{top:12%;left:12%}.s2{top:20%;right:13%;animation-delay:1s}.s3{bottom:16%;left:17%;animation-delay:2s}.s4{bottom:13%;right:15%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}.wrap{width:min(920px,100%);margin:auto}.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:#ad7890}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3.5rem,12vw,7rem);line-height:.95;margin:14px 0;color:#bd6685}.hero p{font-size:1.1rem;max-width:520px;margin:18px auto 28px;line-height:1.7}.pill{border:0;border-radius:999px;padding:14px 24px;background:#d97798;color:white;box-shadow:0 9px 25px #d9779840;cursor:pointer;transition:.2s}.pill:hover{transform:translateY(-2px);background:#c96487}.tiny{font-size:.85rem;color:#987e8c}.section{padding:78px 20px}.section h2{font:500 clamp(2rem,6vw,3.2rem) Georgia,serif;text-align:center;color:#b96685;margin:0 0 12px}.sub{text-align:center;color:#957d89;margin:0 auto 34px;line-height:1.6}.cake-card,.letter,.photo-panel{background:#fff;border:1px solid #f5e3e9;border-radius:28px;padding:28px;box-shadow:0 18px 50px #9b6c7b12}.cake-card{text-align:center;max-width:620px;margin:auto}.cake{font-size:clamp(6rem,20vw,10rem);line-height:1.2;filter:drop-shadow(0 10px 8px #d6a2b455)}.candles{font-size:2rem;margin-bottom:-8px}.cake-note{margin:12px auto 20px;line-height:1.6}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(145deg,#fce2eb,#eee8fb);display:grid;place-items:center;overflow:hidden;position:relative;border:1px dashed #d9a7b8}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo span{position:absolute;left:8px;right:8px;bottom:8px;background:#fffdf0dc;border-radius:999px;padding:7px 9px;font-size:.78rem;text-align:center;color:#895d70}.upload{display:inline-block;margin:0 auto 20px}.upload input{display:none}.upload label{display:inline-block;border:1px solid #e9c7d3;padding:10px 16px;border-radius:999px;cursor:pointer;color:#a45e7a;background:#fff8fa}.letter{max-width:680px;margin:auto;background:linear-gradient(150deg,#fff,#fff8fb)}.letter .hand{font:italic 1.35rem Georgia,serif;color:#bc6b88}.letter p{line-height:1.9}.signature{text-align:right;font:italic 1.3rem Georgia,serif;color:#b96685;margin-top:28px}.surprise{text-align:center;padding:50px 20px;background:#f8effb}.surprise-box{max-width:620px;margin:auto}.surprise h2{margin-bottom:18px}.hidden-message{display:none;margin:24px auto 0;padding:22px;border-radius:20px;background:#fff;line-height:1.8;max-width:520px}.footer{text-align:center;padding:30px;color:#a58d99;font-size:.85rem}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.bit{position:absolute;top:-20px;width:9px;height:14px;border-radius:3px;animation:fall 3.8s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(max-width:600px){.gallery{grid-template-columns:1fr 1fr}.gallery .photo:last-child{display:none}.section{padding:60px 16px}.cake-card,.letter{padding:22px}}
+</style>
+</head>
+<body>
+<div id="confetti"></div>
+<header class="hero">
+  <span class="spark s1">✿</span><span class="spark s2">♡</span><span class="spark s3">✧</span><span class="spark s4">🌷</span>
+  <div class="wrap">
+    <div class="eyebrow">a little page made just for you</div>
+    <h1>Happy Birthday,<br>Prachi ♡</h1>
+    <p>Today deserves a little extra sparkle. So here's a tiny world of smiles, sweet memories, and all the lovely things I wish for you.</p>
+    <button class="pill" onclick="document.querySelector('#cake').scrollIntoView({behavior:'smooth'})">Open your surprise ↓</button>
+    <div class="tiny" style="margin-top:18px">made with a little love & lots of wishes</div>
+  </div>
+</header>
+<main>
+<section class="section" id="cake">
+  <h2>Make a birthday wish ✨</h2><p class="sub">A little cake, just for you. Tap the button when you're ready.</p>
+  <div class="cake-card">
+    <div class="candles" id="flames">🕯️ 🕯️ 🕯️</div>
+    <div class="cake" id="cakeEmoji">🎂</div>
+    <p class="cake-note" id="cakeText">Close your eyes, make a wish, and let the happy moments begin.</p>
+    <button class="pill" id="blow" onclick="blowCandles()">Blow out the candles 💨</button>
+  </div>
+</section>
+<section class="section" style="background:#fff7fa">
+  <h2>Little moments, big smiles</h2><p class="sub">Add your favourite photos here to make this page yours.</p>
+  <div class="photo-panel wrap" style="text-align:center">
+    <div class="upload"><input id="photos" type="file" accept="image/*" multiple><label for="photos">＋ Choose photos from your phone</label></div>
+    <div class="gallery" id="gallery">
+      <div class="photo"><img src="images/prachi-memory-1.jpg" alt="Prachi in a pink outfit" style="display:block"><span>♡ A lovely memory</span></div>
+      <div class="photo"><img src="images/prachi-memory-2.jpg" alt="Prachi in a green outfit" style="display:block"><span>✿ A moment to keep</span></div>
+      <div class="photo"><img src="images/prachi-memory-3.jpg" alt="Prachi in a black and white outfit" style="display:block"><span>☀ One more smile</span></div>
+    </div>
+    <p class="tiny" style="margin:18px 0 0">Photos stay in your browser and are not uploaded anywhere.</p>
+  </div>
+</section>
+<section class="section">
+  <h2>A little note for you 💌</h2><p class="sub">Some wishes are best said from the heart.</p>
+  <article class="letter">
+    <div class="hand">Dear Prachi,</div>
+    <p>Wishing you a day filled with the kind of happiness that stays long after the candles have gone out. May this new year bring you beautiful surprises, peaceful moments, exciting adventures, and countless reasons to smile.</p>
+    <p>Keep being your lovely, wonderful self. I hope you always find sunshine on cloudy days, courage for every new beginning, and people who remind you how special you are.</p>
+    <p>May every little wish you make today find its way to you. You deserve a year as sweet and bright as this celebration.</p>
+    <div class="signature">With warmest wishes ♡</div>
+  </article>
+</section>
+<section class="surprise">
+  <div class="surprise-box">
+    <h2>One last little surprise…</h2>
+    <p class="sub">Because the birthday magic shouldn't end here.</p>
+    <button class="pill" onclick="reveal()">Tap to reveal your surprise 🎁</button>
+    <div class="hidden-message" id="message">🌸 Prachi, may your days be soft, your dreams be big, and your heart always have a reason to dance. Here's to you and a beautiful year ahead! ♡</div>
+  </div>
+</section>
+</main>
+<footer class="footer">Created especially for Prachi · Happy Birthday ♡</footer>
+<script>
+function celebrate(){const box=document.getElementById('confetti');for(let i=0;i<95;i++){const b=document.createElement('i');b.className='bit';b.style.left=Math.random()*100+'%';b.style.background=['#ef9fba','#cbb9ed','#f5cf8d','#a8d8c8','#f6b6a7'][i%5];b.style.animationDelay=Math.random()*1.2+'s';b.style.transform='rotate('+Math.random()*360+'deg)';box.appendChild(b);setTimeout(()=>b.remove(),5200)}}
+function blowCandles(){document.getElementById('flames').textContent='✨  ✨  ✨';document.getElementById('cakeText').textContent='Wish made! May something wonderful find you this year. ♡';document.getElementById('blow').textContent='Yay! Happy Birthday, Prachi 🎉';celebrate()}
+function reveal(){document.getElementById('message').style.display='block';celebrate()}
+document.getElementById('photos').addEventListener('change',e=>{const files=[...e.target.files].slice(0,3);const slots=[...document.querySelectorAll('.photo')];files.forEach((f,i)=>{const img=document.createElement('img');img.src=URL.createObjectURL(f);slots[i].replaceChildren(img);img.style.display='block'})});
+</script>
+</body>
+</html>
